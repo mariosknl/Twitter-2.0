@@ -869,10 +869,10 @@ next-auth@4.24.15:
     preact-render-to-string "^5.1.19"
     uuid "^11.1.1"
 
-next-sanity@13.5.1:
-  version "13.5.1"
-  resolved "https://registry.yarnpkg.com/next-sanity/-/next-sanity-13.5.1.tgz#e46d7d1e310cc6052a6a7d45696dcd2ee8c27fd0"
-  integrity sha512-JMjKQQVHAHhVcJCGnzXhU85tLJ5Hh31xlTdmw05UGoiwphMp6n6JBVOfBqzyNZEH8rbGlpHsmoKp0mIoDiPtZA==
+next-sanity@13.5.2:
+  version "13.5.2"
+  resolved "https://registry.yarnpkg.com/next-sanity/-/next-sanity-13.5.2.tgz#1fdde26723d17fa1a2e5a58e8efc98102af4420b"
+  integrity sha512-ok8Wj1/lpUdEZaVyMjNahhMD/FLrBLDGN/tSL3KlzamTn2aPip3Mn04BMs2dYg7rWbG+zf1M+znI1R20hVj/TA==
   dependencies:
     "@portabletext/react" "^7.0.1"
     "@sanity/client" "^7.28.0"
