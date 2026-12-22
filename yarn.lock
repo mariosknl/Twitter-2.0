@@ -133,10 +133,10 @@
   resolved "https://registry.yarnpkg.com/@panva/hkdf/-/hkdf-1.0.4.tgz#4e02bb248402ff6c5c024e23a68438e2b0e69d67"
   integrity sha512-003xWiCuvePbLaPHT+CRuaV4GlyCAVm6XYSbBZDHoWZGn1mNkVKFaDbGJjjxmEFvizUwlCoM6O18FCBMMky2zQ==
 
-"@portabletext/react@8.0.2":
-  version "8.0.2"
-  resolved "https://registry.yarnpkg.com/@portabletext/react/-/react-8.0.2.tgz#db0a437e809c501552bd55da4972700f5a4c380b"
-  integrity sha512-D825eu342QAQ379bzUXcSR1XGfwRtORsVZaAA86JCKLlShKjELUedzyd0r2B+FBsD4iJsJELKLwTQFglGdL+tw==
+"@portabletext/react@8.0.3":
+  version "8.0.3"
+  resolved "https://registry.yarnpkg.com/@portabletext/react/-/react-8.0.3.tgz#5b7ad416e2db132fc307b115af70bf3997020c04"
+  integrity sha512-jbY0YJP32by9iDCCNBMkby4Kitr8NlMpltpGUZDHZyFGJBReGTr7Uthi9nufjKH/G/aXl2j0aa8yF9xxHODkig==
   dependencies:
     "@portabletext/toolkit" "^6.1.1"
     "@portabletext/types" "^4.0.3"
